@@ -1,4 +1,4 @@
-DSYS Store ERP
+##DSYS Inventory ERP
 
 Offline desktop app (Electron) for store management: inward, outward, stock, and parts allocated to projects, with Excel export, DOCX reports and a custom company logo. Built in the same design and architecture as the Purchase ERP.
 
@@ -26,7 +26,21 @@ Add parts, suppliers and projects.
 Record Inward when material arrives and Outward when it is issued to a project.
 Check Stock and project allocation; export from Reports.
 
-DSYS Purchase ERP
+Gallery
+<img width="1363" height="858" alt="image" src="https://github.com/user-attachments/assets/a8496513-a810-4412-8bb9-3f3155e6059d" />
+<img width="1354" height="858" alt="image" src="https://github.com/user-attachments/assets/61b74037-7b9b-4360-93ad-8137aed6e175" />
+<img width="1358" height="854" alt="image" src="https://github.com/user-attachments/assets/6915db68-9b33-46a2-a5eb-4948a0fb2b12" />
+<img width="1358" height="857" alt="image" src="https://github.com/user-attachments/assets/db6959fc-0d82-418c-9df7-0d0a867499b6" />
+<img width="1354" height="854" alt="image" src="https://github.com/user-attachments/assets/06152d42-3169-4703-9409-ce8892cbf891" />
+<img width="1353" height="858" alt="image" src="https://github.com/user-attachments/assets/1cbafd5a-7f39-4da3-9c70-5015ed8eec1e" />
+<img width="1356" height="858" alt="image" src="https://github.com/user-attachments/assets/d34fc9e5-4c0b-4321-bfee-dedd34ea8a53" />
+<img width="1356" height="852" alt="image" src="https://github.com/user-attachments/assets/e5063696-851a-439f-9c04-2d000ff404c2" />
+<img width="1355" height="857" alt="image" src="https://github.com/user-attachments/assets/68d4f7f8-21d5-4a10-84de-e7fa01068296" />
+<img width="1351" height="855" alt="image" src="https://github.com/user-attachments/assets/559cb455-2f2b-4785-acaa-fc6c7ce79f52" />
+<img width="1355" height="857" alt="image" src="https://github.com/user-attachments/assets/4f6d086c-a06c-4875-98ce-9e9c176e8b33" />
+<img width="1350" height="860" alt="image" src="https://github.com/user-attachments/assets/fda84ae0-23a6-461f-a752-401be4890fca" />
+
+##DSYS Purchase ERP
 
 Offline desktop app (Electron) for project-wise purchasing: part master, suppliers, purchase orders, BOM, custom PO PDF templates, and Excel / PDF reports. All data is stored locally in a single SQLite file.
 
